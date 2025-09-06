@@ -1,0 +1,50 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="70"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="160"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <StackPanel Grid.Column="0" Grid.RowSpan="2">
+            <Label Content="Последние документы"/>
+            <Label Content="1.txt"/>
+            <Label Content="2.txt"/>
+            <Label Content="3.txt"/>
+            <Label Content="4.txt"/>
+            <Label Content="5.txt"/>
+            <Label Content="6.txt"/>
+        </StackPanel>
+        <StackPanel Orientation="Vertical" Grid.Row="0" Grid.Column="1">
+            <StackPanel Orientation="Horizontal">
+                <Button x:Name="btn1" Content="Open" Margin="5, 5, 10, 5"/>
+                <Button x:Name="btn2" Content="Save" Margin="5, 5, 10, 5"/>
+                <Button x:Name="btn3" Content="Close" Margin="5, 5, 10, 5"/>
+                <Button x:Name="btn4" Content="Process" Margin="5, 5, 10, 5"/>
+                <Button x:Name="btn5" Content="About programm" Margin="5, 5, 10, 5"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <Label Content="1.txt" Margin="5, 5, 5, 5" FontWeight="Bold" />
+                <Label Content="2.txt" Margin="5, 5, 5, 5"/>
+                <Label Content="3.txt" Margin="5, 5, 5, 5"/>
+            </StackPanel>
+        </StackPanel>
+        <WrapPanel Grid.Row="1" Grid.Column="1">
+            <Button Content="A" Width="50" Height="50" Margin="10, 10, 10 ,10" Background="Yellow" BorderBrush= "AliceBlue"/>
+            <Button Content="B" Width="50" Height="50" Margin="10, 10, 10 ,10" Background="Red" BorderBrush= "AliceBlue"/>
+            <Button Content="C" Width="50" Height="50" Margin="10, 10, 10 ,10" Background="Green" BorderBrush= "AliceBlue"/>
+            <Button Content="D" Width="50" Height="50" Margin="10, 10, 10 ,10" Background="Blue" BorderBrush= "AliceBlue"/>
+            <Button Content="E" Width="50" Height="50" Margin="10, 10, 10 ,10" Background="Gray" BorderBrush= "AliceBlue"/>
+            <Button Content="F" Width="50" Height="50" Margin="10, 10, 10 ,10" Background="Brown" BorderBrush= "AliceBlue"/>
+        </WrapPanel>
+    </Grid>
+</Window>
